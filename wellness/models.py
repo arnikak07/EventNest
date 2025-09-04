@@ -4,8 +4,8 @@ from datetime import datetime, timezone
 
 class User(db.Model, UserMixin):
     id = db.Column(db.String(15), primary_key=True)
-    email = db.Column(db.String(100), unique=True)
-    password = db.Column(db.String(100))
+    email = db.Column(db.String(100), unique=True, nullable=False)
+    password = db.Column(db.String(255), nullable=False)
     name = db.Column(db.String(100))
     gender = db.Column(db.String(15))
     dept = db.Column(db.String(15))

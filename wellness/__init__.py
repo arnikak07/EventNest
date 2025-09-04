@@ -9,7 +9,7 @@ def create_app():
     app.config['DEBUG'] = True
 
     app.config['SECRET_KEY'] = "secret-key"
-    app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///db.sqlite"
+    app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql://root:Arnikak%40243@localhost/eventnest'
 
     db.init_app(app)
 

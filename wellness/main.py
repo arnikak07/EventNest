@@ -116,10 +116,7 @@ def delete_wp(wpid):
     db.session.commit()
     return redirect(url_for("main.display_admin_wp"))
 
-@main.route("/dashboard")
-@login_required
-def dashboard():
-    return render_template("dashboard.html")
+
 
 
 """
@@ -225,6 +222,12 @@ def delete_ch(chid):
             USER PROGRAMS RELATED FUNCTIONALITY STARTS FROM HERE 
 =================================================================================
 """
+@main.route("/home")
+@login_required
+def home():
+    return render_template("userhome.html")
+
+
 
 @main.route("/userpview")
 @login_required
